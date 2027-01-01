@@ -1,0 +1,12 @@
+{
+  "name": {
+    "en": "Kaleidoscope Cookery Effects"
+  },
+  "author": {
+    "en": "qzgeek"
+  },
+  "description": {
+    "en": "Ports 12 Kaleidoscope Cookery effects to CraftEngine with Folia support.",
+    "zh-Hans": "为 CraftEngine 服务端还原森罗物语的 12 种自定义状态效果，支持 Folia。"
+  }
+}
